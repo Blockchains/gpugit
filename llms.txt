@@ -1,0 +1,15 @@
+# GPUGIT
+
+> Route one NVIDIA GPU to one open-weight stack in four steps.
+
+Checked 2026-11-28. No measured throughput.
+
+- [Decisions](DECISIONS.md)
+- [Forks](docs/FORKS.md)
+- [Time budget](docs/TIME-BUDGET.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Seed manifest](catalogue/seed.json)
+- [Hub](https://blockchains.github.io/gpugit/)
+- [Pinned weight](https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF)
+
+The pinned first win is Qwen2.5-1.5B-Instruct Q4_K_M (labeled 986 MB, apache-2.0) on llama.cpp. Other tasks are refused until a file size is sourced.

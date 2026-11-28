@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Blockchains/.github/main/docs/blocks.schema.json",
+  "schema_version": "1.0",
+  "name": "gpugit",
+  "repo": "Blockchains/gpugit",
+  "summary": "Routes one NVIDIA GPU to one open-weight stack. Four steps, one decision, a ten-minute first output or a plain refusal.",
+  "kind": ["web-app", "cli", "curated-list", "index"],
+  "stability": "experimental",
+  "license": "MIT",
+  "entrypoints": [
+    {
+      "type": "web",
+      "name": "hub",
+      "ref": "https://blockchains.github.io/gpugit/",
+      "usage": "Open the desk. It does not run a model."
+    },
+    {
+      "type": "cli",
+      "name": "install",
+      "ref": "install.sh",
+      "install": "curl -fsSL https://raw.githubusercontent.com/Blockchains/gpugit/main/install.sh | sh",
+      "usage": "Checks nvidia-smi and prints the pinned download. Does not install a driver."
+    },
+    {
+      "type": "file",
+      "name": "seed",
+      "ref": "catalogue/seed.json"
+    }
+  ],
+  "inputs": [
+    {"name": "gpu", "type": "nvidia-smi text or a named card", "description": "Card name and memory."},
+    {"name": "task", "type": "chat|images|video|voice|api", "description": "The one decision."},
+    {"name": "link_mbps", "type": "number", "description": "Used only for the time sum."}
+  ],
+  "outputs": [
+    {"name": "manifest", "type": "json", "description": "Pinned engine, weight, and estimated seconds, or a refusal."}
+  ],
+  "deps": ["nvidia-smi"],
+  "compatible_with": [],
+  "tests": {
+    "command": "sh tests/smoke.sh",
+    "ci": "tests/smoke.sh",
+    "network": false
+  },
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "llms": "llms.txt",
+    "extra": ["DECISIONS.md", "docs/ARCHITECTURE.md", "docs/TIME-BUDGET.md", "docs/FORKS.md"]
+  }
+}

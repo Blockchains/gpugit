@@ -1,0 +1,44 @@
+{
+  "checked": "2026-11-28",
+  "north_star_seconds": 600,
+  "tag": "ESTIMATE except where a source is named",
+  "fast_win": {
+    "task": ["chat", "api"],
+    "engine": "ggml-org/llama.cpp",
+    "weight": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+    "file": "Qwen2.5-1.5B-Instruct-Q4_K_M.gguf",
+    "labeled_size": "986 MB",
+    "decimal_bytes_used_for_clock": 986000000,
+    "license": "apache-2.0",
+    "source": "https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+    "sha256": null,
+    "sha256_note": "Not copied in full this session. Do not invent it.",
+    "vram_floor_gb": 4,
+    "vram_floor_tag": "ESTIMATE",
+    "evidence": "estimate"
+  },
+  "gpus": [
+    {
+      "name": "NVIDIA GeForce RTX 4060",
+      "memory": "8 GB GDDR6",
+      "source": "https://nvidianews.nvidia.com/news/geforce-rtx-4060-family-is-here-nvidias-revolutionary-ada-lovelace-architecture-comes-to-core-gamers-everywhere-starting-at-299"
+    },
+    {
+      "name": "NVIDIA GeForce RTX 4090",
+      "memory": "24 GB GDDR6X",
+      "cuda_capability": "8.9",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/"
+    },
+    {
+      "name": "NVIDIA H100 SXM",
+      "memory": "80 GB",
+      "source": "https://www.nvidia.com/en-eu/data-center/h100/",
+      "note": "H100 NVL is 94 GB and is a different row."
+    }
+  ],
+  "refused_until_a_file_size_is_sourced": ["images", "video", "voice"],
+  "remote_job": {
+    "enabled": false,
+    "note": "Field reserved. Do not send a job to a remote GPU from this manifest."
+  }
+}
